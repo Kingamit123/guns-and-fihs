@@ -30,6 +30,9 @@ import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import org.dih.guns_and_fihs.block.ModBlocks;
+import org.dih.guns_and_fihs.item.ModCreativeModeTabs;
+import org.dih.guns_and_fihs.item.ModItem;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
@@ -48,11 +51,14 @@ public class Guns_and_fihs {
         modEventBus.addListener(this::commonSetup);
 
 
-        // Register ourselves for server and other game events we are interested in.
-        // Note that this is necessary if and only if we want *this* class (Guns_and_fihs) to respond directly to events.
-        // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
-        NeoForge.EVENT_BUS.register(this);
 
+        NeoForge.EVENT_BUS.register(this);
+        ModCreativeModeTabs.register(modEventBus);
+
+
+
+        ModItem.regiser(modEventBus);
+        ModBlocks.register(modEventBus);
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
@@ -73,7 +79,16 @@ public class Guns_and_fihs {
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-
+if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+    event.accept((ModItem.GUN));
+    event.accept(ModItem.PISTOL);
+    event.accept(ModItem.AMMO);
+        }
+if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+    event.accept(ModBlocks.GUN_FORGE);
+    event.accept(ModBlocks.GUN_ORE);
+    event.accept(ModBlocks.DEEPSLATE_GUN_ORE);
+}
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
@@ -92,3 +107,4 @@ public class Guns_and_fihs {
         }
     }
 }
+//vro
