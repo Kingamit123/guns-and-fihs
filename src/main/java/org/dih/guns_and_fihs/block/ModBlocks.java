@@ -12,24 +12,24 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import org.dih.guns_and_fihs.Guns_and_fihs;
 import org.dih.guns_and_fihs.item.ModItem;
 import java.util.function.Supplier;
+import org.dih.guns_and_fihs.block.custom.GunForgeBlock;
 
 public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(Guns_and_fihs.MODID);
 
     public static final DeferredBlock<Block> GUN_FORGE = registerBlock("gun_forge",
-() -> new Block(BlockBehaviour.Properties.of()
-    .instabreak()));
-
+            () -> new GunForgeBlock(BlockBehaviour.Properties.of()
+                    .instabreak()));
 
     public static final DeferredBlock<Block> GUN_ORE = registerBlock("gun_ore",
             () -> new DropExperienceBlock (UniformInt.of(2,4),BlockBehaviour.Properties.of()
-                    .strength(4f).requiresCorrectToolForDrops().destroyTime(0.1f)));
+                    .strength(6f).requiresCorrectToolForDrops().destroyTime(2.5f)));
 
 
     public static final DeferredBlock<Block> DEEPSLATE_GUN_ORE = registerBlock("deepslate_gun_ore",
             () -> new DropExperienceBlock (UniformInt.of(6,7),BlockBehaviour.Properties.of()
-                    .strength(4f).requiresCorrectToolForDrops().destroyTime(0.2f)));
+                    .strength(7f).requiresCorrectToolForDrops().destroyTime(3.7f)));
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);
         registerBlockItem(name, toReturn);

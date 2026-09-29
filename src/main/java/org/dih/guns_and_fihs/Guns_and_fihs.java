@@ -1,19 +1,9 @@
 package org.dih.guns_and_fihs;
 
 import com.mojang.logging.LogUtils;
-import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.network.chat.Component;
-import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -26,13 +16,12 @@ import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
-import net.neoforged.neoforge.registries.DeferredBlock;
-import net.neoforged.neoforge.registries.DeferredHolder;
-import net.neoforged.neoforge.registries.DeferredItem;
-import net.neoforged.neoforge.registries.DeferredRegister;
 import org.dih.guns_and_fihs.block.ModBlocks;
+import org.dih.guns_and_fihs.datagen.DataGenerators;
 import org.dih.guns_and_fihs.item.ModCreativeModeTabs;
 import org.dih.guns_and_fihs.item.ModItem;
+import org.dih.guns_and_fihs.registry.ModMenuTypes;
+import org.dih.guns_and_fihs.registry.ModRecipes;
 import org.slf4j.Logger;
 
 // The value here should match an entry in the META-INF/neoforge.mods.toml file
@@ -55,10 +44,11 @@ public class Guns_and_fihs {
         NeoForge.EVENT_BUS.register(this);
         ModCreativeModeTabs.register(modEventBus);
 
-
-
+        ModRecipes.register(modEventBus);
+        ModMenuTypes.register(modEventBus);
         ModItem.regiser(modEventBus);
         ModBlocks.register(modEventBus);
+        modEventBus.addListener(DataGenerators::gatherData);
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
@@ -83,7 +73,11 @@ if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
     event.accept((ModItem.GUN));
     event.accept(ModItem.PISTOL);
     event.accept(ModItem.AMMO);
-        }
+    event.accept(ModItem.REALGUN);
+    event.accept(ModItem.COOLASSGUN);
+
+
+       }
 if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
     event.accept(ModBlocks.GUN_FORGE);
     event.accept(ModBlocks.GUN_ORE);
@@ -107,4 +101,4 @@ if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
         }
     }
 }
-//vro
+/* Eitan mirken is a geek */

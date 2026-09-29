@@ -5,7 +5,11 @@
   "block.guns_and_fihs.gun_ore": "Gun Ore",
   "block.guns_and_fihs.deepslate_gun_ore": "deepslate Gun Ore",
   "item.guns_and_fihs.ammo": "Gun ammo",
-"creativetab.gun_and_fihs.fihs" : "fihs item",
+  "item.guns_and_fihs.realgun": "Real Gun",
+  "item.guns_and_fihs.coolassgun": "COOL ASS GUN",
+
+  "screen.guns_and_fihs.gun_forge": "Gun Forge",
+  "creativetab.gun_and_fihs.fihs" : "fihs item",
   "creativetab.gun_and_fihs.fihs_blocks" : "fihs blocks"
 
 

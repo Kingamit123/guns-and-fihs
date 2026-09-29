@@ -26,6 +26,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItem.AMMO);
                         output.accept(ModItem.GUN);
                         output.accept(ModItem.PISTOL);
+                        output.accept(ModItem.REALGUN);
+                        output.accept(ModItem.COOLASSGUN);
                     })
                     .build());// 1. Declare the DeferredRegister FIRST
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB_blocks = DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Guns_and_fihs.MODID);
