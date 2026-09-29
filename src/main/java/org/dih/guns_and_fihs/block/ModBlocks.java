@@ -30,10 +30,10 @@ public class ModBlocks {
                     .strength(6f).requiresCorrectToolForDrops().destroyTime(2.5f)));
     public static final DeferredBlock<Block> HOWITFEELSCOOKINGYAMMYFOODASABOYBLOCK = registerBlock("howitfeelscookingyammyfoodasaboyblock",
             () -> new howitfeelscookingyammyfoodasaboyblock(BlockBehaviour.Properties.of()
-                    .strength(6f).requiresCorrectToolForDrops().destroyTime(2.5f).instabreak().sound(SoundType.ANVIL)));
+                    .strength(6f).destroyTime(2.5f).instabreak().sound(SoundType.ANVIL)));
     public static final DeferredBlock<Block> HEXY = registerBlock("hexy",
             () -> new Hexy(BlockBehaviour.Properties.of()
-                    .strength(6f).requiresCorrectToolForDrops().destroyTime(2.5f).instabreak().sound(SoundType.CHAIN)));
+                    .strength(6f).destroyTime(2.5f).instabreak().sound(SoundType.CHAIN)));
 
 
     public static final DeferredBlock<Block> DEEPSLATE_GUN_ORE = registerBlock("deepslate_gun_ore",

@@ -54,7 +54,7 @@ public class howitfeelscookingyammyfoodasaboyblock extends Block {
             }
 
         } else {
-            player.sendSystemMessage(net.minecraft.network.chat.Component.literal( player.getName().getString() + " geva  is a femboys and femboys only come out at night "));
+            player.sendSystemMessage(net.minecraft.network.chat.Component.literal( player.getName().getString() + " Geva  is a femboys and femboys only come out at night "));
 
         }
         return InteractionResult.sidedSuccess(level.isClientSide);  }
