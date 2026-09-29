@@ -82,6 +82,12 @@ if (event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
     event.accept(ModBlocks.GUN_FORGE);
     event.accept(ModBlocks.GUN_ORE);
     event.accept(ModBlocks.DEEPSLATE_GUN_ORE);
+    event.accept(ModBlocks.HOWITFEELSCOOKINGYAMMYFOODASABOYBLOCK);
+    event.accept(ModBlocks.HEXY);
+
+
+
+
 }
     }
 

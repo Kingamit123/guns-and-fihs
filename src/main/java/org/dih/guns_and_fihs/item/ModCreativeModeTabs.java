@@ -45,6 +45,8 @@ public class ModCreativeModeTabs {
 output.accept(ModBlocks.GUN_FORGE);
 output.accept(ModBlocks.GUN_ORE);
 output.accept(ModBlocks.DEEPSLATE_GUN_ORE);
+output.accept(ModBlocks.HOWITFEELSCOOKINGYAMMYFOODASABOYBLOCK);
+output.accept(ModBlocks.HEXY);
 
 
 
