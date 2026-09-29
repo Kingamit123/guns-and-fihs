@@ -20,3 +20,4 @@ If you want to compile the mod yourself or contribute to the code:
 1. Clone this repository to your local machine:
    ```bash
    git clone [https://github.com/YOUR-USERNAME/Guns_and_fihs.git](https://github.com/YOUR-USERNAME/Guns_and_fihs.git)
+note this mod was made with SOME(not all or most) ai created code and images
