@@ -13,6 +13,14 @@
     {
       "id": "guns_and_fihs:ammo",
       "count": 64
+    },
+    {
+      "id": "minecraft:diamond",
+      "count": 64
+    },
+    {
+      "id": "minecraft:netherite_ingot",
+      "count": 64
     }
   ],
   "output": {

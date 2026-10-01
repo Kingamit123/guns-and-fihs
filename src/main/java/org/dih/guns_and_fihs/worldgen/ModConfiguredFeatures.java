@@ -16,12 +16,12 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import java.util.List;
 
 public class ModConfiguredFeatures {
-    // One key per ore "family" (e.g. an ore + its deepslate variant share one configured feature, like vanilla).
-    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_GUN_ORE_KEY = registerKey("overworld_gun_ore");
+        // One key per ore "family" (e.g. an ore + its deepslate variant share one configured feature, like vanilla).
+        public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_GUN_ORE_KEY = registerKey("overworld_gun_ore");
 
-    public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
-        RuleTest stoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
-        RuleTest deepslateReplaceables = new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES);
+        public static void bootstrap(BootstrapContext<ConfiguredFeature<?, ?>> context) {
+            RuleTest stoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
+            RuleTest deepslateReplaceables = new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES);
 
 
 
