@@ -2,9 +2,13 @@ package org.dih.guns_and_fihs.block.custom;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.network.chat.Component;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
@@ -13,6 +17,8 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.phys.BlockHitResult;
+
+import java.util.List;
 
 public class howitfeelscookingyammyfoodasaboyblock extends Block {
     public howitfeelscookingyammyfoodasaboyblock(BlockBehaviour.Properties properties) {
@@ -67,4 +73,11 @@ public class howitfeelscookingyammyfoodasaboyblock extends Block {
         return net.minecraft.core.Direction.UP;
     }
 
+    @Override
+    public void appendHoverText(ItemStack  stack, Item.TooltipContext context, List<Component> tooltipC, TooltipFlag tooltipFla ) {
+
+    tooltipC.add(Component.translatable("tooltip.guns_and_fihs.howitfeelscookingyammyfoodasaboyblock.tooltip"));
+
+        super.appendHoverText(stack,context,tooltipC,tooltipFla);
+    }
 }

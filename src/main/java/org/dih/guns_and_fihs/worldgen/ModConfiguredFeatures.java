@@ -23,6 +23,8 @@ public class ModConfiguredFeatures {
         RuleTest stoneReplaceables = new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES);
         RuleTest deepslateReplaceables = new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES);
 
+
+
         List<OreConfiguration.TargetBlockState> overworldGunOreTargets = List.of(
                 OreConfiguration.target(stoneReplaceables, ModBlocks.GUN_ORE.get().defaultBlockState()),
                 OreConfiguration.target(deepslateReplaceables, ModBlocks.DEEPSLATE_GUN_ORE.get().defaultBlockState())
@@ -36,7 +38,7 @@ public class ModConfiguredFeatures {
     }
 
     public static ResourceKey<ConfiguredFeature<?, ?>> registerKey(String name) {
-        // 📌 Replace "guns_and_fihs" below if your actual Mod ID string is named differently in your main class
+
         return ResourceKey.create(Registries.CONFIGURED_FEATURE, ResourceLocation.fromNamespaceAndPath("guns_and_fihs", name));
     }
 

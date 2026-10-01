@@ -75,6 +75,8 @@ if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
     event.accept(ModItem.AMMO);
     event.accept(ModItem.REALGUN);
     event.accept(ModItem.COOLASSGUN);
+    event.accept(ModItem.MINIGUN);
+
 
 
        }

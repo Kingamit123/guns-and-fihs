@@ -12,6 +12,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import org.dih.guns_and_fihs.Guns_and_fihs;
 import org.dih.guns_and_fihs.item.custom.RealGun;
+import org.dih.guns_and_fihs.item.custom.minigun;
 
 public class ModItem {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(Guns_and_fihs.MODID);
@@ -23,6 +24,8 @@ public static final DeferredItem<Item> PISTOL = ITEMS.register("pistol",
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> REALGUN = ITEMS.register("realgun",
             () -> new RealGun(new Item.Properties().rarity(Rarity.EPIC ).stacksTo(1)));
+    public static final DeferredItem<Item> MINIGUN = ITEMS.register("minigun",
+            () -> new minigun(new Item.Properties().rarity(Rarity.EPIC ).stacksTo(1)));
     public static final DeferredItem<Item> COOLASSGUN = ITEMS.register("coolassgun",
             () -> new RealGun(new Item.Properties().rarity(Rarity.EPIC).stacksTo(1).fireResistant().attributes(ItemAttributeModifiers.builder()
                     .add(

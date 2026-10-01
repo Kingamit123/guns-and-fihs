@@ -15,12 +15,17 @@
   "item.guns_and_fihs.ammo": "Gun ammo",
   "item.guns_and_fihs.realgun": "Real Gun",
   "item.guns_and_fihs.coolassgun": "COOL ASS GUN",
+  "item.guns_and_fihs.minigun": "MiniGun",
 
 
 
   "screen.guns_and_fihs.gun_forge": "Gun Forge",
   "creativetab.gun_and_fihs.fihs" : "fihs item",
-  "creativetab.gun_and_fihs.fihs_blocks" : "fihs blocks"
+  "creativetab.gun_and_fihs.fihs_blocks" : "fihs blocks",
+
+
+
+  "tooltip.guns_and_fihs.howitfeelscookingyammyfoodasaboyblock.tooltip": "this block will make you feel very good at night  drop a real gun on the hexy block to obtaine"
 
 
 }
