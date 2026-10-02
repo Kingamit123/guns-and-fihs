@@ -1,0 +1,11 @@
+// 1.21.1	2026-10-02T18:33:27.2696179	Recipes
+db3af450f4fafc0a61d566d8a8e4bc7910cc9a08 data/guns_and_fihs/advancement/recipes/misc/ammo.json
+b6c1513e0a270045d0d130800ac36796f2fa5f61 data/guns_and_fihs/advancement/recipes/misc/gun.json
+03ffb07439213681a83345fef285d2ec6e086395 data/guns_and_fihs/advancement/recipes/misc/gun_forge.json
+155385dbd01c1e5c81c16c408dfb9c60717d8485 data/guns_and_fihs/advancement/recipes/misc/hexy.json
+70e7182c8e0e815d9483efb0657533b1e49de4ef data/guns_and_fihs/recipe/ammo.json
+ad44ca31a5f7bd0d6a52115ab7ae29dae106f969 data/guns_and_fihs/recipe/gun.json
+c3e635671d184a9d447a32eaacdbfa995149183c data/guns_and_fihs/recipe/gun_forge.json
+2a201bf68525e07c4d703eb1e422bdb6fd528519 data/guns_and_fihs/recipe/hexy.json
+e8d718a0690abed1fc94e016aede78a452706e3e data/guns_and_fihs/recipe/minigun.json
+64d59947c5b5cc90758316e1af228ddfbac70602 data/guns_and_fihs/recipe/realgun.json

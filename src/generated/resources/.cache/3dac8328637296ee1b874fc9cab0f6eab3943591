@@ -1,0 +1,3 @@
+// 1.21.1	2026-10-02T18:33:27.2716168	Tags for minecraft:block mod id guns_and_fihs
+1691cd81fba82c29e4b7836d7fe3cc32fdf5850f data/minecraft/tags/block/mineable/pickaxe.json
+124a49a259304c0a13b909e271228e7a7a007b67 data/minecraft/tags/block/needs_iron_tool.json

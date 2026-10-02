@@ -1,0 +1,21 @@
+{
+  "type": "guns_and_fihs:gun_forging",
+  "inputs": [
+    {
+      "count": 64,
+      "id": "minecraft:iron_ingot"
+    },
+    {
+      "count": 1,
+      "id": "guns_and_fihs:gun"
+    },
+    {
+      "count": 5,
+      "id": "guns_and_fihs:realgun"
+    }
+  ],
+  "output": {
+    "count": 1,
+    "id": "guns_and_fihs:minigun"
+  }
+}
