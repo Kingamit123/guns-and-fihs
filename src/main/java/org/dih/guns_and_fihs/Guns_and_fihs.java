@@ -17,7 +17,6 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 import org.dih.guns_and_fihs.block.ModBlocks;
-import org.dih.guns_and_fihs.datagen.DataGenerators;
 import org.dih.guns_and_fihs.item.ModCreativeModeTabs;
 import org.dih.guns_and_fihs.item.ModItem;
 import org.dih.guns_and_fihs.registry.ModMenuTypes;
@@ -48,7 +47,7 @@ public class Guns_and_fihs {
         ModMenuTypes.register(modEventBus);
         ModItem.regiser(modEventBus);
         ModBlocks.register(modEventBus);
-        modEventBus.addListener(DataGenerators::gatherData);
+        // DataGenerators.gatherData is already wired up via @EventBusSubscriber, don't add it again here
         // Register the item to a creative tab
         modEventBus.addListener(this::addCreative);
 
