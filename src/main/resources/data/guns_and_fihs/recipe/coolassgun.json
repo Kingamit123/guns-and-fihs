@@ -1,18 +1,22 @@
 {
   "type": "guns_and_fihs:gun_forging",
+  "secret": true,
   "inputs": [
     {
-      "id": "minecraft:iron_ingot",
-      "count": 64
-    },
-
-    {
-      "id": "guns_and_fihs:realgun",
-      "count": 5
+      "id": "guns_and_fihs:minigun",
+      "count": 1
     },
     {
-      "id": "guns_and_fihs:ammo",
-      "count": 64
+      "id": "guns_and_fihs:sniper",
+      "count": 1
+    },
+    {
+      "id": "minecraft:netherite_ingot",
+      "count": 4
+    },
+    {
+      "id": "minecraft:nether_star",
+      "count": 1
     }
   ],
   "output": {

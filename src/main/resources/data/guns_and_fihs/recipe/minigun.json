@@ -1,0 +1,25 @@
+{
+  "type": "guns_and_fihs:gun_forging",
+  "inputs": [
+    {
+      "id": "guns_and_fihs:realgun",
+      "count": 1
+    },
+    {
+      "id": "minecraft:iron_block",
+      "count": 16
+    },
+    {
+      "id": "minecraft:netherite_ingot",
+      "count": 1
+    },
+    {
+      "id": "guns_and_fihs:ammo",
+      "count": 64
+    }
+  ],
+  "output": {
+    "id": "guns_and_fihs:minigun",
+    "count": 1
+  }
+}

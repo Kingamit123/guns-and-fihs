@@ -4,7 +4,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
-public class Coolassgun extends GunItem {
+public class Coolassgun extends ScopedGun {
     public Coolassgun(Item.Properties properties) {
         super(properties);
     }
@@ -12,6 +12,21 @@ public class Coolassgun extends GunItem {
     @Override
     protected void triggerRecoil() {
         GunClientProxy.triggerRecoil(10.5f, 0.8f, 10.2f);
+    }
+
+    @Override
+    public float getScopeZoom() {
+        return 6.0f;
+    }
+
+    @Override
+    public int getMagazineSize() {
+        return 30;
+    }
+
+    @Override
+    protected int getReloadTicks() {
+        return 40; // 2 seconds
     }
 
     @Override

@@ -27,6 +27,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModItem.GUN);
                         output.accept(ModItem.PISTOL);
                         output.accept(ModItem.REALGUN);
+                        output.accept(ModItem.SNIPER);
+                        output.accept(ModItem.MINIGUN);
                         output.accept(ModItem.COOLASSGUN);
                     })
                     .build());

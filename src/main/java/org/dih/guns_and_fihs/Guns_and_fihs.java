@@ -20,6 +20,8 @@ import org.dih.guns_and_fihs.block.ModBlocks;
 import org.dih.guns_and_fihs.datagen.DataGenerators;
 import org.dih.guns_and_fihs.item.ModCreativeModeTabs;
 import org.dih.guns_and_fihs.item.ModItem;
+import org.dih.guns_and_fihs.registry.ModAttachments;
+import org.dih.guns_and_fihs.registry.ModDataComponents;
 import org.dih.guns_and_fihs.registry.ModEntities;
 import org.dih.guns_and_fihs.registry.ModMenuTypes;
 import org.dih.guns_and_fihs.registry.ModRecipes;
@@ -47,6 +49,8 @@ public class Guns_and_fihs {
 
         ModRecipes.register(modEventBus);
         ModEntities.register(modEventBus);
+        ModAttachments.register(modEventBus);
+        ModDataComponents.register(modEventBus);
         ModMenuTypes.register(modEventBus);
         ModItem.regiser(modEventBus);
         ModBlocks.register(modEventBus);
@@ -76,6 +80,8 @@ if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
     event.accept(ModItem.PISTOL);
     event.accept(ModItem.AMMO);
     event.accept(ModItem.REALGUN);
+    event.accept(ModItem.SNIPER);
+    event.accept(ModItem.MINIGUN);
     event.accept(ModItem.COOLASSGUN);
 
 

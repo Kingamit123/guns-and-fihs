@@ -10,10 +10,24 @@ group = mod_group_id
 
 repositories {
     mavenLocal()
+    maven {
+        name = 'JEI'
+        url = 'https://maven.blamejared.com/'
+        content {
+            includeGroup 'mezz.jei'
+            includeGroupAndSubgroups 'net.mezzdev'
+        }
+    }
+    mavenCentral()
 }
 
 base {
     archivesName = mod_id
+}
+
+// The built mod is called "guns_and_fihs 2.0.jar"
+tasks.named('jar') {
+    archiveFileName = "${mod_id} ${mod_version}.jar"
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
@@ -96,11 +110,10 @@ sourceSets.main.resources { srcDir 'src/generated/resources' }
 
 
 dependencies {
-    // Example mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
-    // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"
-    // compileOnly "mezz.jei:jei-${mc_version}-forge-api:${jei_version}"
-    // runtimeOnly "mezz.jei:jei-${mc_version}-forge:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-common-api:${jei_version}"
+    compileOnly "mezz.jei:jei-${minecraft_version}-neoforge-api:${jei_version}"
+    runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
 
     // Example mod dependency using a mod jar from ./libs with a flat dir repository
     // This maps to ./libs/coolmod-${mc_version}-${coolmod_version}.jar

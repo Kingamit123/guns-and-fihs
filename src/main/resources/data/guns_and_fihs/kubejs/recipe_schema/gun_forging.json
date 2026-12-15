@@ -1,0 +1,30 @@
+{
+  "keys": [
+    {
+      "name": "output",
+      "role": "output",
+      "type": "kubejs:item_stack"
+    },
+    {
+      "name": "inputs",
+      "role": "input",
+      "type": {
+        "type": "kubejs:list",
+        "component": "kubejs:item_stack",
+        "can_write_self": true
+      }
+    },
+    {
+      "name": "secret",
+      "role": "other",
+      "type": "kubejs:boolean",
+      "optional": false
+    }
+  ],
+  "constructors": [
+    {
+      "keys": ["output", "inputs"]
+    }
+  ],
+  "unique": ["output"]
+}

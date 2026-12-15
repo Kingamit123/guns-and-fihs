@@ -1,19 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
-  "key": {
-    "B": {
-      "item": "minecraft:iron_ingot"
-    }
-  },
   "pattern": [
     "B",
-    "B",
-    "B"
+    "C",
+    "F"
   ],
-
+  "key": {
+    "B": {
+      "item": "minecraft:diamond"
+    },
+    "C": {
+      "item": "minecraft:gunpowder"
+    },
+    "F": {
+      "item": "minecraft:gray_dye"
+    }
+  },
   "result": {
-    "count": 16,
-    "id": "guns_and_fihs:ammo"
+    "id": "guns_and_fihs:pistol",
+    "count": 4
   }
 }
