@@ -8,7 +8,7 @@ import net.minecraft.world.level.Level;
 
 // A fair bolt-action sniper: one strong shot, then a short wait before the next
 public class Sniper extends ScopedGun {
-    private static final float DAMAGE = 40.0f;
+    private static final float DAMAGE = 24.0f;
     private static final float SPEED = 24.0f;
     private static final float SCOPE_ZOOM = 5.0f;
     private static final int FIRE_COOLDOWN = 30; // 1.5 seconds between shots

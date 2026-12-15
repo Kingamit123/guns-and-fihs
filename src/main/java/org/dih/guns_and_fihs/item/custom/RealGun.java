@@ -26,6 +26,6 @@ public class RealGun extends GunItem {
 
     @Override
     protected void fireProjectile(Level level, Player player) {
-        shootBullet(level, player, 64.0f, 256.0f);
+        shootBullet(level, player, 10.0f, 256.0f);
     }
 }

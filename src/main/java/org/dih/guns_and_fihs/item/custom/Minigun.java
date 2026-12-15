@@ -13,7 +13,7 @@ public class Minigun extends AutomaticGun {
     private static final int SLOW_FIRE_DELAY = 2; // 10 shots per second right after spinning up
     private static final int FAST_FIRE_DELAY = 1; // 20 shots per second at full speed
 
-    private static final float DAMAGE = 8.0f;
+    private static final float DAMAGE = 2.0f;
     private static final float SPEED = 16.0f;
     private static final float SPREAD = 1.5f;
 
