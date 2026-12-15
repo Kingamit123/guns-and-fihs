@@ -21,7 +21,7 @@ If you want to compile the mod yourself or contribute to the code:
    ```bash
    git clone [https://github.com/YOUR-USERNAME/Guns_and_fihs.git](https://github.com/YOUR-USERNAME/Guns_and_fihs.git)
    ```
-note this mod was made with SOME(not all or most) ai created code and images
+
 
 ## Weapon recoil
 In `RealGun.java`, `Coolassgun.java` and `Minigun.java`, change each gun's values passed to `GunClientProxy.triggerRecoil`. The values are upward pitch, maximum random sideways yaw, and camera shake; `0` disables that component. Guns also kick back in the player's hand, harder when the upward pitch is higher. The guns share firing logic in `GunItem.java`; new guns can extend it and provide their own recoil and projectile settings. Extend `ScopedGun` for a gun with a scope (set `getScopeZoom`), or `AutomaticGun` for a gun that fires while right click is held.
@@ -67,3 +67,7 @@ ServerEvents.recipes(event => {
 })
 ```
 Use items, not tags, for the ingredients. An amount cannot be more than one stack, so items that do not stack, like the guns that shoot, can only be asked for once.
+
+
+## Notes
+note this mod was made with SOME(not all or most) ai created code and images
